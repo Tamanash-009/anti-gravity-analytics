@@ -1,0 +1,66 @@
+.kpiCard {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-secondary);
+}
+
+.title {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.icon {
+  color: var(--text-tertiary);
+}
+
+.value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.875rem;
+}
+
+.trendUp {
+  color: var(--color-success);
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.trendDown {
+  color: var(--color-danger);
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.trendNeutral {
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.comparison {
+  color: var(--text-tertiary);
+  font-size: 0.75rem;
+}
